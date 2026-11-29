@@ -21,5 +21,5 @@
 
 ✩ [`School-club-supply-organizer.py`](q2/School-club-supply-organizer.py) <- problem 1
 
-✩ [`travel_destination_manager.py`](q2/travel_destination_manager.py) <- problem 2
+✩ [`Classroom-attendance-counter.py`](q2/Classroom-attendance-counter.py) <- problem 2
 
