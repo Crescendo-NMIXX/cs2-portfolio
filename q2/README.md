@@ -15,7 +15,11 @@
 
 ✩ [`multiplication_table_generator.py`](q2/multiplication_table_generator.py)
 
-✩ [`My_school_bag.py`](q2/My_school_bag.py) <- Exercise 1
+✩ [`My_school_bag.py`](q2/My_school_bag.py) 
 
-✩ [`travel_destination_manager.py`](q2/travel_destination_manager.py) <- Exercise 2
+✩ [`travel_destination_manager.py`](q2/travel_destination_manager.py) 
+
+✩ [`School-club-supply-organizer.py`](q2/School-club-supply-organizer.py) <- problem 1
+
+✩ [`travel_destination_manager.py`](q2/travel_destination_manager.py) <- problem 2
 
